@@ -52,7 +52,7 @@
     "@codewrapped/parser": "workspace:*",
     "@codewrapped/stats": "workspace:*",
     "@resvg/resvg-wasm": "2.6.2",
-    "satori": "0.63.2",
-    "sql.js": "^1.15.2"
+    "satori": "0.64.3",
+    "sql.js": "^1.17.0"
   }
 }
